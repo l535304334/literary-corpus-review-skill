@@ -1,0 +1,6 @@
+interface:
+  display_name: "拈雪庐·创作全景研究"
+  short_description: "面向文学语料与作家全集的文本细读、历时批评、反证及关系建模"
+  default_prompt: "使用 $literary-corpus-review 对我提供的作品语料进行创作全景研究，按实际覆盖范围交付可追溯的综合评价与关系可视化。"
+policy:
+  allow_implicit_invocation: true

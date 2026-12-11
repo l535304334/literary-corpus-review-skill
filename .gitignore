@@ -1,0 +1,7 @@
+__pycache__/
+dist/
+.env
+.env.*
+*.log
+*.jsonl
+~$*

@@ -1,0 +1,5 @@
+work_id,version_id,author,title,genre,file,batch_id,role,first_draft_year,revision_year,publication_year,commentary_year,catalog_source,read_range,read_status,sha256
+W01,W01-v1,佚舟,水尺,散文,corpus/W01-v1.txt,B01,基准初稿,2018,UNKNOWN,UNKNOWN,UNKNOWN,corpus/README.md:L7,1-5,COMPLETE,2a72839d2be45b46fc1afc89adaf6e45ab1edc10a17be7e4b6b5ae36b0c2fda0
+W01,W01-v2,佚舟,水尺,散文,corpus/W01-v2.txt,B01,采用版本,2018,2021,2022,UNKNOWN,corpus/README.md:L8,1-6,COMPLETE,909218bbb0157565c0025ed336c779dc591d8cccb199b0e546bbd336ccdea342
+W02,W02-v1,佚舟,雨布,自由诗,corpus/W02-v1.txt,B01,采用版本,2020,UNKNOWN,2020,UNKNOWN,corpus/README.md:L9,1-7,COMPLETE,d93c6c188ccd1b4b4029b982b24d7ceae877b6e36cfae7c77492eb996d39ba8c
+W03,W03-v1,佚舟,停航公告,微型小说,corpus/W03-v1.txt,I01,增量采用版本,2023,UNKNOWN,2024,UNKNOWN,corpus/README.md:L10,1-6,COMPLETE,10f9d0b7ea47a1129426fea1f2cb3ae3b7ee4efc6e3d1a898d0e815dabc48e16
