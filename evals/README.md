@@ -4,8 +4,11 @@ Run static checks from the repository root.
 
 ```sh
 python -m pip install PyYAML
+python scripts/test_verify.py
 python scripts/verify.py
 ```
+
+The regression tests use temporary copies of the licensed fictional sample. The package validator uses an explicit reviewed core-member allowlist; any genuinely new packaged resource must be reviewed and added deliberately. Unreviewed resources, malformed evidence locators and blank evidence IDs must fail before release.
 
 To test actual routing, copy [the fictional corpus](../examples/corpus/README.md) to a clean disposable directory as `corpus/`. Install the Skill and start a fresh Codex session per row. Preserve the full session output locally. With CLI, use `codex exec --skip-git-repo-check --ephemeral --json "<prompt>"` and capture stdout as JSONL. When inspecting a routing trace, count a completed read of the installed SKILL.md, or a structured event proving the runtime injected its instructions. Check file paths, status and content. Merely mentioning the Skill, requesting a failed read, or echoing its name does not establish activation. Negative cases require a complete observed run with no such activation. The application listing endpoint `skills/list` evidences discovery; it does not evidence a model turn or desktop UI selection.
 

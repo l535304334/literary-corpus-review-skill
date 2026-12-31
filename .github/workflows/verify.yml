@@ -17,4 +17,5 @@ jobs:
         working-directory: literary-corpus-review
         run: |
           python -m pip install PyYAML
+          python scripts/test_verify.py
           python scripts/verify.py
